@@ -1,14 +1,68 @@
-# Hi, There! 👋
-- 👦 I’m Ach Miftahul Rizqy
-- 💻 I’m a web developer with experience in designing, modeling database, coding, and testing complex systems.
-- 🏡 I'm based in Surabaya, Indonesia
-- 👀 I’m highly proficient in [Laravel](https://laravel.com/), [SailsJS](https://sailsjs.com/), [NextJS](https://nextjs.org/), [ReactJS](https://reactjs.org/) and [Bootstrap CSS](https://getbootstrap.com/)
-- 🌱 I’m currently learning [GoLang](https://golang.org/) and [DevOps](https://en.wikipedia.org/wiki/DevOps) life cycle
-- 📫 If you interested, reach me on [LinkedIn](https://www.linkedin.com/in/ach-miftahul-rizky-96330a150/) 
- 
+<div align="center">
 
-<!---
-- 💞️ I’m looking to collaborate on your team (open or close source project) as a remote worker / freelance
-rizkymiff/rizkymiff is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<h1>Amrizqi</h1>
+<sub>Achmad Miftahul Rizqi · Backend Engineer · Surabaya, ID</sub>
+
+<br /><br />
+
+<!-- SOCIAL & METRIC BADGES: Edit or add your own links below -->
+<a href="https://rizkymiff.github.io"><img src="https://img.shields.io/badge/web-rizkymiff.github.io-18181b?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
+<a href="https://github.com/rizkymiff?tab=followers"><img src="https://img.shields.io/github/followers/rizkymiff?style=flat-square&label=followers&color=18181b&labelColor=09090b" alt="Followers" /></a>
+<a href="https://github.com/rizkymiff?tab=repositories"><img src="https://img.shields.io/github/stars/rizkymiff?affiliations=OWNER&style=flat-square&label=stars&color=18181b&labelColor=09090b" alt="Stars" /></a>
+<img src="https://hits.sh/github.com/rizkymiff.svg?style=flat-square&label=views&color=18181b&labelColor=09090b" alt="Profile Views" />
+
+</div>
+
+<br />
+
+<img
+  alt="Sequence 0: The Fool — Lord of the Mysteries"
+  src=".github/assets/the-fool.jpg"
+  align="right"
+  height="370px"
+  style="margin-left: 18px;"
+/>
+
+```yaml
+# sequence 0 · the fool
+identity:  Achmad Miftahul Rizqi
+role:      Backend Engineer @ Winpay
+domain:    FinTech & Payment Gateway
+
+focus:
+  - Blockchain & Distributed Systems
+  - Data Processing & Pipelines
+  - AI Integration & DevTools
+  - R&D & Open-Source
+
+stack:
+  backend: [Go, Rust, PHP/Laravel, TypeScript, Java]
+  infra:   [Docker, Kubernetes, GitLab CI, GCP]
+  observe: [Elasticsearch, Kibana, Grafana]
+```
+
+> *"Zero is not emptiness—it is the freedom to begin. Walk as The Fool: stay curious above the fog, embrace the unknown, and build what doesn't exist yet."*
+
+<br clear="right" />
+
+---
+
+### Building
+
+<!-- AUTO-REPOS:START -->
+- **[commit-ai](https://github.com/rizkymiff/commit-ai)** [![stars](https://img.shields.io/github/stars/rizkymiff/commit-ai?style=flat&color=0D1117)](https://github.com/rizkymiff/commit-ai) — `JavaScript` · Commit-AI adalah alat command-line yang membantu Anda menghasilkan pesan commit otomatis…
+- **[example-api](https://github.com/rizkymiff/example-api)** [![stars](https://img.shields.io/github/stars/rizkymiff/example-api?style=flat&color=0D1117)](https://github.com/rizkymiff/example-api) — `Go`
+- **[zenzivasms](https://github.com/rizkymiff/zenzivasms)** [![stars](https://img.shields.io/github/stars/rizkymiff/zenzivasms?style=flat&color=0D1117)](https://github.com/rizkymiff/zenzivasms) — `PHP` · Integrasi api sms gateway zenziva
+- **[rizkymiff.github.io](https://github.com/rizkymiff/rizkymiff.github.io)** [![stars](https://img.shields.io/github/stars/rizkymiff/rizkymiff.github.io?style=flat&color=0D1117)](https://github.com/rizkymiff/rizkymiff.github.io) — `HTML`
+<!-- AUTO-REPOS:END -->
+
+<br />
+
+<div align="center">
+<sub>
+<a href="./TECH_STACK.md">Full Tech Stack</a> ·
+<!-- AUTO-UPDATED:START -->
+Praise The Fool · Last synced 2026-12-19
+<!-- AUTO-UPDATED:END -->
+</sub>
+</div>
