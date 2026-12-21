@@ -50,6 +50,7 @@ stack:
 ### Building
 
 <!-- AUTO-REPOS:START -->
+- **[gatekeeper](https://github.com/rizkymiff/gatekeeper)** [![stars](https://img.shields.io/github/stars/rizkymiff/gatekeeper?style=flat&color=0D1117)](https://github.com/rizkymiff/gatekeeper) — `PHP`
 - **[pathway](https://github.com/rizkymiff/pathway)** [![stars](https://img.shields.io/github/stars/rizkymiff/pathway?style=flat&color=0D1117)](https://github.com/rizkymiff/pathway) — `Go` · Zero-dependency Go 1.18+ typed streaming data pipeline with honest backpressure, ret…
 - **[commit-ai](https://github.com/rizkymiff/commit-ai)** [![stars](https://img.shields.io/github/stars/rizkymiff/commit-ai?style=flat&color=0D1117)](https://github.com/rizkymiff/commit-ai) — `JavaScript` · Commit-AI adalah alat command-line yang membantu Anda menghasilkan pesan commit otom…
 - **[example-api](https://github.com/rizkymiff/example-api)** [![stars](https://img.shields.io/github/stars/rizkymiff/example-api?style=flat&color=0D1117)](https://github.com/rizkymiff/example-api) — `Go`
@@ -63,7 +64,7 @@ stack:
 <sub>
 <a href="./TECH_STACK.md">Full Tech Stack</a> ·
 <!-- AUTO-UPDATED:START -->
-Praise The Fool · Last synced 2026-12-19
+Praise The Fool · Last synced 2026-12-21
 <!-- AUTO-UPDATED:END -->
 </sub>
 </div>
