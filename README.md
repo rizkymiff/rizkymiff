@@ -60,6 +60,13 @@ stack:
 
 <br />
 
+### Upstream Contributions
+
+- **[laravel/octane](https://github.com/laravel/octane)** — Handle union and intersection return types in `RoadRunnerClient::resolveStreamResponseCallback()` ([#1204](https://github.com/laravel/octane/pull/1204))
+- **[codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4)** — Return `false` for non-numeric strings in `number_to_size()` and `number_to_amount()` ([#10958](https://github.com/codeigniter4/CodeIgniter4/pull/10958))
+
+<br />
+
 <div align="center">
 <sub>
 <a href="./TECH_STACK.md">Full Tech Stack</a> ·
