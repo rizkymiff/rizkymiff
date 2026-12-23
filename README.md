@@ -50,8 +50,8 @@ stack:
 ### Building
 
 <!-- AUTO-REPOS:START -->
-- **[gatekeeper](https://github.com/rizkymiff/gatekeeper)** [![stars](https://img.shields.io/github/stars/rizkymiff/gatekeeper?style=flat&color=0D1117)](https://github.com/rizkymiff/gatekeeper) — `PHP`
 - **[pathway](https://github.com/rizkymiff/pathway)** [![stars](https://img.shields.io/github/stars/rizkymiff/pathway?style=flat&color=0D1117)](https://github.com/rizkymiff/pathway) — `Go` · Zero-dependency Go 1.18+ typed streaming data pipeline with honest backpressure, ret…
+- **[gatekeeper](https://github.com/rizkymiff/gatekeeper)** [![stars](https://img.shields.io/github/stars/rizkymiff/gatekeeper?style=flat&color=0D1117)](https://github.com/rizkymiff/gatekeeper) — `PHP`
 - **[commit-ai](https://github.com/rizkymiff/commit-ai)** [![stars](https://img.shields.io/github/stars/rizkymiff/commit-ai?style=flat&color=0D1117)](https://github.com/rizkymiff/commit-ai) — `JavaScript` · Commit-AI adalah alat command-line yang membantu Anda menghasilkan pesan commit otom…
 - **[example-api](https://github.com/rizkymiff/example-api)** [![stars](https://img.shields.io/github/stars/rizkymiff/example-api?style=flat&color=0D1117)](https://github.com/rizkymiff/example-api) — `Go`
 - **[zenzivasms](https://github.com/rizkymiff/zenzivasms)** [![stars](https://img.shields.io/github/stars/rizkymiff/zenzivasms?style=flat&color=0D1117)](https://github.com/rizkymiff/zenzivasms) — `PHP` · Integrasi api sms gateway zenziva
