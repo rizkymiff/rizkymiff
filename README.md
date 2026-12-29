@@ -54,8 +54,8 @@ stack:
 - **[pathway](https://github.com/rizkymiff/pathway)** [![stars](https://img.shields.io/github/stars/rizkymiff/pathway?style=flat&color=0D1117)](https://github.com/rizkymiff/pathway) — `Go` · Zero-dependency Go 1.18+ typed streaming data pipeline with honest backpressure, ret…
 - **[gatekeeper](https://github.com/rizkymiff/gatekeeper)** [![stars](https://img.shields.io/github/stars/rizkymiff/gatekeeper?style=flat&color=0D1117)](https://github.com/rizkymiff/gatekeeper) — `PHP`
 - **[commit-ai](https://github.com/rizkymiff/commit-ai)** [![stars](https://img.shields.io/github/stars/rizkymiff/commit-ai?style=flat&color=0D1117)](https://github.com/rizkymiff/commit-ai) — `JavaScript` · Commit-AI adalah alat command-line yang membantu Anda menghasilkan pesan commit otom…
-- **[example-api](https://github.com/rizkymiff/example-api)** [![stars](https://img.shields.io/github/stars/rizkymiff/example-api?style=flat&color=0D1117)](https://github.com/rizkymiff/example-api) — `Go`
 - **[zenzivasms](https://github.com/rizkymiff/zenzivasms)** [![stars](https://img.shields.io/github/stars/rizkymiff/zenzivasms?style=flat&color=0D1117)](https://github.com/rizkymiff/zenzivasms) — `PHP` · Integrasi api sms gateway zenziva
+- **[rizkymiff.github.io](https://github.com/rizkymiff/rizkymiff.github.io)** [![stars](https://img.shields.io/github/stars/rizkymiff/rizkymiff.github.io?style=flat&color=0D1117)](https://github.com/rizkymiff/rizkymiff.github.io) — `HTML`
 <!-- AUTO-REPOS:END -->
 
 <br />
@@ -63,6 +63,8 @@ stack:
 ### Upstream Contributions
 
 <!-- AUTO-PRS:START -->
+- **[codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4)** — fix: re-enable controller filters in worker mode ([#10981](https://github.com/codeigniter4/CodeIgniter4/pull/10981))
+- **[codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4)** — fix: preserve raw query parameter values ([#10972](https://github.com/codeigniter4/CodeIgniter4/pull/10972))
 - **[laravel/octane](https://github.com/laravel/octane)** — [2.x] Clean up output buffers on uncaught exceptions in Worker::handle() ([#1206](https://github.com/laravel/octane/pull/1206))
 - **[codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4)** — fix(Helpers): return false for non-numeric strings in number_to_size() and number_to_amount() ([#10958](https://github.com/codeigniter4/CodeIgniter4/pull/10958))
 - **[laravel/octane](https://github.com/laravel/octane)** — Handle union and intersection return types in RoadRunnerClient::resolveStreamResponseCallback() ([#1204](https://github.com/laravel/octane/pull/1204))
@@ -74,7 +76,7 @@ stack:
 <sub>
 <a href="./TECH_STACK.md">Full Tech Stack</a> ·
 <!-- AUTO-UPDATED:START -->
-Praise The Fool · Last synced 2026-12-27
+Praise The Fool · Last synced 2026-12-29
 <!-- AUTO-UPDATED:END -->
 </sub>
 </div>
