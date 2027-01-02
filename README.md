@@ -50,12 +50,12 @@ stack:
 ### Building
 
 <!-- AUTO-REPOS:START -->
+- **[rizkymiff.github.io](https://github.com/rizkymiff/rizkymiff.github.io)** [![stars](https://img.shields.io/github/stars/rizkymiff/rizkymiff.github.io?style=flat&color=0D1117)](https://github.com/rizkymiff/rizkymiff.github.io) — `CSS`
 - **[spectator](https://github.com/rizkymiff/spectator)** [![stars](https://img.shields.io/github/stars/rizkymiff/spectator?style=flat&color=0D1117)](https://github.com/rizkymiff/spectator) — `PHP` · Sequential Swoole worker runtime for CodeIgniter 4.7 applications
 - **[pathway](https://github.com/rizkymiff/pathway)** [![stars](https://img.shields.io/github/stars/rizkymiff/pathway?style=flat&color=0D1117)](https://github.com/rizkymiff/pathway) — `Go` · Zero-dependency Go 1.18+ typed streaming data pipeline with honest backpressure, ret…
 - **[gatekeeper](https://github.com/rizkymiff/gatekeeper)** [![stars](https://img.shields.io/github/stars/rizkymiff/gatekeeper?style=flat&color=0D1117)](https://github.com/rizkymiff/gatekeeper) — `PHP`
 - **[commit-ai](https://github.com/rizkymiff/commit-ai)** [![stars](https://img.shields.io/github/stars/rizkymiff/commit-ai?style=flat&color=0D1117)](https://github.com/rizkymiff/commit-ai) — `JavaScript` · Commit-AI adalah alat command-line yang membantu Anda menghasilkan pesan commit otom…
 - **[zenzivasms](https://github.com/rizkymiff/zenzivasms)** [![stars](https://img.shields.io/github/stars/rizkymiff/zenzivasms?style=flat&color=0D1117)](https://github.com/rizkymiff/zenzivasms) — `PHP` · Integrasi api sms gateway zenziva
-- **[rizkymiff.github.io](https://github.com/rizkymiff/rizkymiff.github.io)** [![stars](https://img.shields.io/github/stars/rizkymiff/rizkymiff.github.io?style=flat&color=0D1117)](https://github.com/rizkymiff/rizkymiff.github.io) — `HTML`
 <!-- AUTO-REPOS:END -->
 
 <br />
@@ -63,6 +63,7 @@ stack:
 ### Upstream Contributions
 
 <!-- AUTO-PRS:START -->
+- **[codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4)** — fix: load fresh config when resetting for worker mode ([#11017](https://github.com/codeigniter4/CodeIgniter4/pull/11017))
 - **[codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4)** — fix: re-enable controller filters in worker mode ([#10981](https://github.com/codeigniter4/CodeIgniter4/pull/10981))
 - **[codeigniter4/CodeIgniter4](https://github.com/codeigniter4/CodeIgniter4)** — fix: preserve raw query parameter values ([#10972](https://github.com/codeigniter4/CodeIgniter4/pull/10972))
 - **[laravel/octane](https://github.com/laravel/octane)** — [2.x] Clean up output buffers on uncaught exceptions in Worker::handle() ([#1206](https://github.com/laravel/octane/pull/1206))
@@ -76,7 +77,7 @@ stack:
 <sub>
 <a href="./TECH_STACK.md">Full Tech Stack</a> ·
 <!-- AUTO-UPDATED:START -->
-Praise The Fool · Last synced 2026-12-29
+Praise The Fool · Last synced 2027-01-02
 <!-- AUTO-UPDATED:END -->
 </sub>
 </div>
